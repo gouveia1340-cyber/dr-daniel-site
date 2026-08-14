@@ -1,0 +1,811 @@
+<meta charset="utf-8" />
+<title>Dr. Daniel Sturzeneker — Cirurgião-Dentista em Marataízes, ES</title>
+<meta name="description" content="Odontologia contemporânea em Marataízes, ES. Precisão clínica e cuidado humano com Dr. Daniel Sturzeneker, Cirurgião-Dentista." />
+<style>
+  @font-face{
+    font-family:'DSPublicSans';
+    font-style:normal;
+    font-weight:300 800;
+    font-display:swap;
+    src:url(data:font/woff2;base64,__PUBLICSANS__) format('woff2');
+  }
+  @font-face{
+    font-family:'DSSpectral';
+    font-style:normal;
+    font-weight:300;
+    font-display:swap;
+    src:url(data:font/woff2;base64,__SPECTRAL300__) format('woff2');
+  }
+  @font-face{
+    font-family:'DSSpectral';
+    font-style:normal;
+    font-weight:400;
+    font-display:swap;
+    src:url(data:font/woff2;base64,__SPECTRAL400__) format('woff2');
+  }
+  @font-face{
+    font-family:'DSSpectral';
+    font-style:normal;
+    font-weight:500;
+    font-display:swap;
+    src:url(data:font/woff2;base64,__SPECTRAL500__) format('woff2');
+  }
+  @font-face{
+    font-family:'DSSpectral';
+    font-style:normal;
+    font-weight:600;
+    font-display:swap;
+    src:url(data:font/woff2;base64,__SPECTRAL600__) format('woff2');
+  }
+  @font-face{
+    font-family:'DSSpectral';
+    font-style:italic;
+    font-weight:400;
+    font-display:swap;
+    src:url(data:font/woff2;base64,__SPECTRAL400I__) format('woff2');
+  }
+
+  :root{
+    color-scheme: light;
+    --scroll-p: 0;
+    --blue-deep:#123B5D;
+    --blue-deep-hover:#0D304D;
+    --blue-mid:#286A96;
+    --blue-pale:#E8F2F8;
+    --bg:#FAFAF8;
+    --bg-alt:#F8F8F6;
+    --ink:#14242F;
+    --ink-soft:#5E6B73;
+    --sand:#C5AD86;
+    --sand-soft:#EFE6D6;
+    --white:#FFFFFF;
+    --line: rgba(18,59,93,.13);
+    --line-soft: rgba(18,59,93,.08);
+    --shadow-sm: 0 10px 30px -18px rgba(18,59,93,.35);
+    --shadow-lg: 0 40px 80px -32px rgba(18,59,93,.32);
+    --radius-lg: 30px;
+    --radius-md: 18px;
+    --radius-sm: 10px;
+    --ease: cubic-bezier(.22,.61,.36,1);
+    --font-display:'DSSpectral', 'Iowan Old Style', Georgia, serif;
+    --font-body:'DSPublicSans', -apple-system, 'Segoe UI', sans-serif;
+    --container: 1180px;
+  }
+
+  *,*::before,*::after{ box-sizing:border-box; }
+  html{ scroll-behavior:smooth; }
+  @media (prefers-reduced-motion: reduce){
+    html{ scroll-behavior:auto; }
+    *,*::before,*::after{ animation-duration:.001ms !important; animation-iteration-count:1 !important; transition-duration:.001ms !important; scroll-behavior:auto !important; }
+  }
+
+  body{
+    margin:0;
+    background:var(--bg);
+    color:var(--ink);
+    font-family:var(--font-body);
+    font-size:16px;
+    line-height:1.6;
+    -webkit-font-smoothing:antialiased;
+    text-rendering:optimizeLegibility;
+    overflow-x:hidden;
+  }
+
+  img{ max-width:100%; display:block; }
+  a{ color:inherit; text-decoration:none; }
+  ul{ margin:0; padding:0; list-style:none; }
+  h1,h2,h3,h4{ margin:0; font-family:var(--font-display); font-weight:500; color:var(--ink); text-wrap:balance; }
+  p{ margin:0; }
+  button{ font-family:inherit; }
+
+  .container{ max-width:var(--container); margin:0 auto; padding:0 32px; }
+  @media (max-width:640px){ .container{ padding:0 20px; } }
+
+  #tratamentos,#abordagem,#consultorio,#contato{ scroll-margin-top:96px; }
+
+  .eyebrow{
+    font-family:var(--font-body);
+    font-size:.76rem;
+    font-weight:600;
+    letter-spacing:.16em;
+    text-transform:uppercase;
+    color:var(--blue-mid);
+    margin:0 0 16px;
+    display:flex;
+    align-items:center;
+    gap:10px;
+  }
+  .eyebrow::before{
+    content:'';
+    width:22px;
+    height:1px;
+    background:var(--sand);
+    display:inline-block;
+  }
+  .eyebrow--light{ color:#BFD6E6; }
+  .eyebrow--light::before{ background:var(--sand); }
+  .eyebrow--center{ justify-content:center; }
+
+  .lede{ font-size:1.08rem; color:var(--ink-soft); line-height:1.75; max-width:46ch; }
+  .lede--light{ color:#CFE0EA; }
+
+  /* ---------- Buttons ---------- */
+  .btn{
+    display:inline-flex;
+    align-items:center;
+    gap:10px;
+    padding:15px 26px;
+    border-radius:999px;
+    font-size:.95rem;
+    font-weight:600;
+    letter-spacing:.01em;
+    white-space:nowrap;
+    transition:transform .35s var(--ease), background-color .3s var(--ease), color .3s var(--ease), border-color .3s var(--ease), box-shadow .3s var(--ease);
+    border:1px solid transparent;
+    cursor:pointer;
+  }
+  .btn svg{ width:18px; height:18px; flex:none; }
+  .btn-primary{ background:var(--blue-deep); color:#fff; box-shadow:var(--shadow-sm); }
+  .btn-primary:hover{ background:var(--blue-deep-hover); transform:translateY(-2px); box-shadow:var(--shadow-lg); }
+  .btn-secondary{ background:transparent; color:var(--blue-deep); border-color:var(--line); }
+  .btn-secondary:hover{ background:var(--blue-pale); border-color:var(--blue-mid); transform:translateY(-2px); }
+  .btn-light{ background:#fff; color:var(--blue-deep); box-shadow:0 20px 44px -18px rgba(0,0,0,.35); }
+  .btn-light:hover{ background:var(--blue-pale); transform:translateY(-2px); }
+
+  /* ---------- Reveal ---------- */
+  [data-reveal]{ opacity:0; transform:translateY(28px); transition:opacity .9s var(--ease), transform .9s var(--ease); }
+  [data-reveal].is-visible{ opacity:1; transform:translateY(0); }
+  [data-reveal-delay="1"]{ transition-delay:.12s; }
+  [data-reveal-delay="2"]{ transition-delay:.24s; }
+  [data-reveal-delay="3"]{ transition-delay:.36s; }
+
+  /* ---------- Nav ---------- */
+  .nav-wrap{ position:fixed; top:0; left:0; right:0; z-index:100; padding:18px 20px 0; }
+  .nav-shell{
+    max-width:var(--container);
+    margin:0 auto;
+    background:transparent;
+    backdrop-filter:none;
+    -webkit-backdrop-filter:none;
+    border:1px solid transparent;
+    border-radius:24px;
+    box-shadow:none;
+    overflow:hidden;
+    transition:background-color .5s var(--ease), border-color .5s var(--ease), box-shadow .5s var(--ease), backdrop-filter .5s var(--ease);
+  }
+  .nav-shell.scrolled{
+    background:rgba(250,250,248,.86);
+    backdrop-filter:blur(14px) saturate(140%);
+    -webkit-backdrop-filter:blur(14px) saturate(140%);
+    border-color:var(--line-soft);
+    box-shadow:0 20px 50px -30px rgba(18,59,93,.35);
+  }
+  .nav-top{
+    height:72px;
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    gap:16px;
+    padding:0 12px 0 20px;
+  }
+  .brand{ display:flex; align-items:center; gap:12px; }
+  .brand-mark{
+    width:42px; height:42px; border-radius:50%;
+    background:var(--blue-deep);
+    color:#fff;
+    display:flex; align-items:center; justify-content:center;
+    font-family:var(--font-display); font-weight:500; font-size:1rem; letter-spacing:.02em;
+    flex:none;
+  }
+  .brand-word{
+    font-family:var(--font-display);
+    font-size:.98rem;
+    font-weight:500;
+    line-height:1.2;
+    color:#fff;
+    transition:color .5s var(--ease);
+  }
+  .brand-word em{ font-style:normal; display:block; font-size:.72rem; color:rgba(255,255,255,.78); font-family:var(--font-body); font-weight:500; letter-spacing:.03em; margin-top:2px; transition:color .5s var(--ease); }
+  .nav-shell.scrolled .brand-word{ color:var(--ink); }
+  .nav-shell.scrolled .brand-word em{ color:var(--ink-soft); }
+
+  .nav-toggle{
+    width:44px; height:44px; border-radius:50%;
+    background:transparent; border:1px solid rgba(255,255,255,.5);
+    display:flex; align-items:center; justify-content:center;
+    flex-direction:column; gap:5px;
+    cursor:pointer;
+    transition:background-color .3s var(--ease), border-color .5s var(--ease);
+    order:-1;
+  }
+  .nav-toggle:hover{ background:rgba(255,255,255,.14); }
+  .nav-toggle span{
+    width:16px; height:1.5px; background:#fff;
+    transition:transform .4s var(--ease), opacity .3s var(--ease), background-color .5s var(--ease);
+  }
+  .nav-shell.scrolled .nav-toggle{ border-color:var(--line); }
+  .nav-shell.scrolled .nav-toggle:hover{ background:var(--blue-pale); }
+  .nav-shell.scrolled .nav-toggle span{ background:var(--blue-deep); }
+  .nav-shell.open .nav-toggle span:first-child{ transform:translateY(3.25px) rotate(45deg); }
+  .nav-shell.open .nav-toggle span:last-child{ transform:translateY(-3.25px) rotate(-45deg); }
+
+  .nav-links{ display:flex; align-items:center; gap:30px; margin-right:6px; }
+  .nav-links a{
+    font-size:.9rem; font-weight:500; color:rgba(255,255,255,.86);
+    position:relative; padding:4px 0;
+    transition:color .3s var(--ease);
+  }
+  .nav-links a::after{
+    content:''; position:absolute; left:0; right:100%; bottom:-2px; height:1px;
+    background:var(--sand); transition:right .35s var(--ease);
+  }
+  .nav-links a:hover{ color:#fff; }
+  .nav-links a:hover::after{ right:0; }
+  .nav-shell.scrolled .nav-links a{ color:var(--ink-soft); }
+  .nav-shell.scrolled .nav-links a::after{ background:var(--blue-mid); }
+  .nav-shell.scrolled .nav-links a:hover{ color:var(--blue-deep); }
+  @media (max-width:860px){ .nav-links{ display:none; } }
+
+  .nav-cta{
+    background:var(--blue-deep); color:#fff;
+    padding:11px 22px; border-radius:999px;
+    font-size:.86rem; font-weight:600;
+    transition:background-color .3s var(--ease), transform .3s var(--ease);
+  }
+  .nav-cta:hover{ background:var(--blue-deep-hover); transform:translateY(-1px); }
+
+  .nav-panel-wrap{ display:grid; grid-template-rows:0fr; transition:grid-template-rows .55s var(--ease); }
+  .nav-shell.open .nav-panel-wrap{ grid-template-rows:1fr; }
+  .nav-panel{ overflow:hidden; min-height:0; }
+  .nav-panel-inner{
+    display:grid; grid-template-columns:repeat(3,1fr); gap:12px;
+    padding:0 12px 12px;
+  }
+  @media (max-width:720px){ .nav-panel-inner{ grid-template-columns:1fr; } }
+
+  .nav-card{
+    border-radius:16px; padding:22px 20px;
+    display:flex; flex-direction:column; gap:14px;
+    min-height:150px;
+    transform:translateY(10px); opacity:0;
+    transition:transform .5s var(--ease), opacity .5s var(--ease);
+  }
+  .nav-shell.open .nav-card{ transform:translateY(0); opacity:1; }
+  .nav-shell.open .nav-card:nth-child(2){ transition-delay:.06s; }
+  .nav-shell.open .nav-card:nth-child(3){ transition-delay:.12s; }
+  .nav-card--deep{ background:var(--blue-deep); color:#fff; }
+  .nav-card--mid{ background:var(--blue-mid); color:#fff; }
+  .nav-card--sand{ background:var(--sand-soft); color:var(--blue-deep); }
+  .nav-card-label{ font-size:.78rem; font-weight:600; text-transform:uppercase; letter-spacing:.1em; opacity:.8; }
+  .nav-card-links{ display:flex; flex-direction:column; gap:10px; margin-top:auto; }
+  .nav-card-links a{ font-family:var(--font-display); font-size:1.15rem; font-weight:500; display:flex; align-items:center; justify-content:space-between; gap:8px; }
+  .nav-card-links a svg{ width:15px; height:15px; opacity:.7; transition:transform .3s var(--ease); flex:none; }
+  .nav-card-links a:hover svg{ transform:translate(2px,-2px); }
+
+  /* ---------- Hero ---------- */
+  .hero{
+    position:relative; overflow:hidden; isolation:isolate;
+    min-height:100vh; min-height:100svh;
+    display:flex; align-items:center;
+  }
+  @media (max-width:760px){ .hero{ align-items:flex-end; } }
+  .hero-media{ position:absolute; inset:0; z-index:0; }
+  .hero-photo{
+    width:100%; height:100%; object-fit:cover; object-position:62% 20%;
+    opacity:calc(1 - var(--scroll-p) * 0.45);
+    filter:blur(calc(var(--scroll-p) * 2px));
+    transform:scale(calc(1 + var(--scroll-p) * 0.04));
+    will-change:opacity, transform, filter;
+  }
+  @media (max-width:760px){ .hero-photo{ object-position:56% 12%; } }
+  .hero-scrim{
+    position:absolute; inset:0;
+    background:
+      linear-gradient(100deg, rgba(9,20,29,.88) 0%, rgba(9,20,29,.64) 27%, rgba(9,20,29,.3) 48%, rgba(9,20,29,.08) 64%, rgba(9,20,29,0) 78%),
+      linear-gradient(180deg, rgba(9,20,29,.52) 0%, rgba(9,20,29,0) 26%);
+  }
+  @media (max-width:760px){
+    .hero-scrim{
+      background:
+        linear-gradient(180deg, rgba(9,18,26,.22) 0%, rgba(9,18,26,.08) 24%, rgba(9,18,26,.38) 54%, rgba(9,18,26,.86) 82%, rgba(9,18,26,.94) 100%),
+        linear-gradient(180deg, rgba(9,20,29,.55) 0%, rgba(9,20,29,0) 16%);
+    }
+  }
+  .hero-wash{
+    position:absolute; inset:0; background:var(--blue-deep);
+    opacity:calc(.08 + var(--scroll-p) * 0.42);
+  }
+  .hero-fade-bottom{
+    position:absolute; left:0; right:0; bottom:-1px;
+    height:calc(90px + var(--scroll-p) * 240px);
+    background:linear-gradient(to bottom, rgba(250,250,248,0), var(--bg) 92%);
+    opacity:calc(.5 + var(--scroll-p) * 0.5);
+  }
+
+  .hero-content{
+    position:relative; z-index:2; width:100%;
+    padding:150px 0 90px;
+    transform:translateY(calc(var(--scroll-p) * 32px));
+    opacity:calc(1 - var(--scroll-p) * 0.15);
+    will-change:opacity, transform;
+  }
+  @media (max-width:760px){ .hero-content{ padding:0 0 120px; } }
+  .hero-copy-block{ max-width:640px; }
+  .hero-copy-block h1{ font-size:clamp(2.5rem,5.2vw,4.3rem); line-height:1.06; letter-spacing:-.01em; font-weight:500; color:#fff; text-shadow:0 2px 24px rgba(0,0,0,.18); }
+  .hero-copy-block h1 em{ font-style:italic; color:var(--sand); font-weight:400; }
+  .hero-copy-block .lede{ margin-top:22px; }
+  .hero-actions{ display:flex; flex-wrap:wrap; gap:14px; margin-top:36px; }
+  .btn-outline-light{ background:rgba(255,255,255,.08); color:#fff; border-color:rgba(255,255,255,.55); backdrop-filter:blur(6px); -webkit-backdrop-filter:blur(6px); }
+  .btn-outline-light:hover{ background:rgba(255,255,255,.18); border-color:#fff; transform:translateY(-2px); }
+
+  .hero-meta{ display:flex; flex-wrap:wrap; align-items:center; gap:16px; margin-top:44px; padding-top:26px; border-top:1px solid rgba(255,255,255,.24); }
+  .hero-meta-item{ font-size:.85rem; color:rgba(255,255,255,.9); display:flex; align-items:center; gap:8px; font-weight:500; }
+  .hero-meta-item svg{ width:16px; height:16px; color:var(--sand); flex:none; }
+  .hero-meta-divider{ width:1px; height:14px; background:rgba(255,255,255,.32); }
+  @media (max-width:480px){ .hero-meta-divider{ display:none; } }
+
+  .hero-scrollcue{
+    position:absolute; left:50%; bottom:28px; z-index:2; transform:translateX(-50%);
+    display:flex; flex-direction:column; align-items:center; gap:2px;
+    opacity:calc(1 - var(--scroll-p) * 5); pointer-events:none;
+  }
+  .hero-scrollcue span{ position:relative; width:1px; height:36px; overflow:hidden; background:rgba(255,255,255,.28); }
+  .hero-scrollcue span::after{
+    content:''; position:absolute; left:0; top:-36px; width:1px; height:36px; background:var(--sand);
+    animation:cue-drop 2.4s ease-in-out infinite;
+  }
+  @keyframes cue-drop{ 0%{ transform:translateY(0); } 100%{ transform:translateY(72px); } }
+  @media (max-width:760px){ .hero-scrollcue{ display:none; } }
+
+  /* ---------- Section shell ---------- */
+  .section{ padding:112px 0; position:relative; }
+  .section--pale{ background:var(--blue-pale); }
+  .section-head{ max-width:640px; margin:0 auto 60px; text-align:center; }
+  .section-head .eyebrow{ justify-content:center; }
+  .section-head h2{ font-size:clamp(1.9rem,3.2vw,2.7rem); line-height:1.16; }
+
+  /* ---------- Cards / services ---------- */
+  .grid-cards{ display:grid; grid-template-columns:repeat(3,1fr); gap:24px; }
+  @media (max-width:900px){ .grid-cards{ grid-template-columns:repeat(2,1fr); } }
+  @media (max-width:620px){ .grid-cards{ grid-template-columns:1fr; } }
+
+  .card{
+    position:relative; background:#fff; border:1px solid var(--line-soft);
+    border-radius:var(--radius-md); padding:34px 28px; overflow:hidden;
+    transition:border-color .4s var(--ease), transform .4s var(--ease), box-shadow .4s var(--ease);
+  }
+  .card:hover{ transform:translateY(-6px); border-color:var(--blue-mid); box-shadow:var(--shadow-lg); }
+  .card::before{
+    content:''; position:absolute; inset:0; border-radius:inherit; pointer-events:none;
+    background:radial-gradient(280px circle at var(--mx,50%) var(--my,50%), rgba(40,106,150,.14), transparent 62%);
+    opacity:0; transition:opacity .4s var(--ease);
+  }
+  .card:hover::before{ opacity:1; }
+  .card-icon{
+    width:52px; height:52px; border-radius:14px; background:var(--blue-pale);
+    display:flex; align-items:center; justify-content:center; margin-bottom:22px;
+    color:var(--blue-deep); position:relative;
+  }
+  .card-icon svg{ width:26px; height:26px; stroke:currentColor; fill:none; stroke-width:1.5; stroke-linecap:round; stroke-linejoin:round; }
+  .card h3{ font-size:1.2rem; font-weight:500; margin-bottom:10px; position:relative; }
+  .card p{ font-size:.92rem; color:var(--ink-soft); line-height:1.65; position:relative; }
+
+  /* ---------- Quote / approach ---------- */
+  .quote-grid{ display:grid; grid-template-columns:1.1fr 1fr; gap:70px; align-items:start; }
+  @media (max-width:900px){ .quote-grid{ grid-template-columns:1fr; gap:56px; } }
+  .pull-quote{ margin:0; }
+  .pull-quote blockquote{
+    margin:0; font-family:var(--font-display); font-style:italic; font-weight:400;
+    font-size:clamp(1.5rem,2.6vw,2.15rem); line-height:1.42; color:var(--ink);
+    position:relative; padding-left:28px; border-left:2px solid var(--sand);
+  }
+  .pull-quote figcaption{ margin-top:22px; padding-left:30px; font-size:.85rem; color:var(--ink-soft); font-weight:600; letter-spacing:.03em; }
+
+  .principles{ display:flex; flex-direction:column; gap:30px; }
+  .principles li{ display:flex; gap:18px; }
+  .principle-num{ font-family:var(--font-display); font-style:italic; font-size:1.3rem; color:var(--blue-mid); flex:none; width:30px; }
+  .principles h4{ font-size:1.02rem; font-weight:600; font-family:var(--font-body); margin-bottom:6px; }
+  .principles p{ font-size:.9rem; color:var(--ink-soft); line-height:1.6; max-width:44ch; }
+
+  /* ---------- Location ---------- */
+  .loc-grid{ display:grid; grid-template-columns:1fr .9fr; gap:60px; align-items:center; }
+  @media (max-width:900px){ .loc-grid{ grid-template-columns:1fr; gap:48px; } }
+  .loc-copy .lede strong{ color:var(--ink); font-weight:600; }
+  .loc-actions{ display:flex; flex-wrap:wrap; gap:14px; margin-top:30px; }
+  .loc-whats-link{
+    display:inline-flex; align-items:center; gap:8px; margin-top:24px;
+    font-size:.88rem; font-weight:600; color:var(--blue-mid);
+  }
+  .loc-whats-link svg{ width:14px; height:14px; transition:transform .3s var(--ease); flex:none; }
+  .loc-whats-link:hover svg{ transform:translate(2px,-2px); }
+  .loc-whats-link:hover{ color:var(--blue-deep); }
+
+  .loc-visual{
+    display:block; background:#fff; border-radius:var(--radius-lg); border:1px solid var(--line-soft);
+    aspect-ratio:4/3.2; position:relative; overflow:hidden;
+    box-shadow:var(--shadow-sm);
+    transition:transform .4s var(--ease), box-shadow .4s var(--ease), border-color .4s var(--ease);
+  }
+  .loc-visual:hover{ transform:translateY(-4px); box-shadow:var(--shadow-lg); border-color:var(--blue-mid); }
+  .loc-visual > svg{ position:absolute; inset:0; width:100%; height:100%; }
+  .loc-visual-info{ position:absolute; top:28px; left:28px; right:28px; display:flex; flex-direction:column; gap:5px; }
+  .loc-visual-name{ font-family:var(--font-display); font-size:1.35rem; font-weight:500; color:var(--blue-deep); line-height:1.2; }
+  .loc-visual-city{ font-size:.78rem; color:var(--ink-soft); font-weight:600; letter-spacing:.08em; text-transform:uppercase; }
+  .loc-visual-cta{
+    position:absolute; bottom:24px; left:28px;
+    display:inline-flex; align-items:center; gap:8px;
+    font-size:.8rem; font-weight:600; color:var(--blue-deep);
+    background:var(--blue-pale); padding:9px 16px; border-radius:999px;
+    transition:gap .3s var(--ease), background-color .3s var(--ease);
+  }
+  .loc-visual-cta svg{ position:static; width:13px; height:13px; }
+  .loc-visual:hover .loc-visual-cta{ gap:12px; background:#fff; }
+
+  /* ---------- Final CTA ---------- */
+  .cta-final{
+    background:var(--blue-deep); color:#fff; padding:120px 0; text-align:center;
+    position:relative; overflow:hidden;
+  }
+  .cta-final::before{
+    content:''; position:absolute; inset:0;
+    background:
+      radial-gradient(600px circle at 15% 20%, rgba(255,255,255,.05), transparent 60%),
+      radial-gradient(500px circle at 85% 80%, rgba(197,173,134,.10), transparent 60%);
+    pointer-events:none;
+  }
+  .cta-inner{ position:relative; max-width:600px; margin:0 auto; display:flex; flex-direction:column; align-items:center; }
+  .cta-final h2{ color:#fff; font-size:clamp(2.1rem,3.6vw,3rem); line-height:1.15; }
+  .cta-final .lede{ margin:20px 0 38px; max-width:48ch; }
+
+  /* ---------- Footer ---------- */
+  .footer{ background:var(--bg-alt); border-top:1px solid var(--line-soft); padding:64px 0 40px; }
+  .footer-inner{ display:flex; flex-wrap:wrap; justify-content:space-between; gap:36px; padding-bottom:36px; border-bottom:1px solid var(--line-soft); }
+  .brand--footer .brand-mark{ background:var(--blue-deep); }
+  .footer-nav{ display:flex; gap:28px; flex-wrap:wrap; }
+  .footer-nav a{ font-size:.88rem; color:var(--ink-soft); transition:color .3s var(--ease); }
+  .footer-nav a:hover{ color:var(--blue-deep); }
+  .footer-fine{ font-size:.82rem; color:var(--ink-soft); line-height:1.6; max-width:34ch; }
+  .footer-copy{ font-size:.78rem; color:var(--ink-soft); margin-top:24px; }
+
+  /* ---------- Floating WhatsApp ---------- */
+  .whatsapp-float{
+    position:fixed; right:24px; bottom:24px; z-index:200;
+    width:58px; height:58px; border-radius:50%;
+    background:var(--blue-deep); color:#fff;
+    display:flex; align-items:center; justify-content:center;
+    box-shadow:0 18px 40px -14px rgba(18,59,93,.55);
+    transition:transform .35s var(--ease), background-color .3s var(--ease);
+  }
+  .whatsapp-float:hover{ transform:translateY(-3px) scale(1.04); background:var(--blue-deep-hover); }
+  .whatsapp-float svg{ width:26px; height:26px; }
+  .whatsapp-float::before{
+    content:''; position:absolute; inset:-8px; border-radius:50%;
+    border:1px solid var(--blue-mid); opacity:.5;
+    animation:pulse-ring 2.8s ease-out infinite;
+  }
+  @keyframes pulse-ring{ 0%{ transform:scale(.82); opacity:.55; } 80%,100%{ transform:scale(1.28); opacity:0; } }
+  @media (max-width:640px){ .whatsapp-float{ right:16px; bottom:16px; width:52px; height:52px; } .whatsapp-float svg{ width:23px; height:23px; } }
+</style>
+
+<a href="#tratamentos" class="sr-only" style="position:absolute;left:-9999px;">Pular para o conteúdo</a>
+
+<header class="nav-wrap">
+  <div class="nav-shell" id="navShell">
+    <div class="nav-top">
+      <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="navPanel" aria-label="Abrir menu">
+        <span></span><span></span>
+      </button>
+      <a class="brand" href="#top">
+        <span class="brand-mark">DS</span>
+        <span class="brand-word">Dr. Daniel Sturzeneker<em>Cirurgião-Dentista</em></span>
+      </a>
+      <nav class="nav-links" aria-label="Navegação principal">
+        <a href="#tratamentos">Tratamentos</a>
+        <a href="#abordagem">Abordagem</a>
+        <a href="#consultorio">Consultório</a>
+      </nav>
+      <a class="nav-cta" href="#contato">Agendar</a>
+    </div>
+    <div class="nav-panel-wrap">
+      <nav class="nav-panel" id="navPanel" aria-hidden="true">
+        <div class="nav-panel-inner">
+          <div class="nav-card nav-card--deep">
+            <p class="nav-card-label">Tratamentos</p>
+            <div class="nav-card-links">
+              <a href="#tratamentos">Estética <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17L17 7M17 7H9M17 7V15"/></svg></a>
+              <a href="#tratamentos">Implantodontia <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17L17 7M17 7H9M17 7V15"/></svg></a>
+              <a href="#tratamentos">Ortodontia <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17L17 7M17 7H9M17 7V15"/></svg></a>
+            </div>
+          </div>
+          <div class="nav-card nav-card--mid">
+            <p class="nav-card-label">Consultório</p>
+            <div class="nav-card-links">
+              <a href="#abordagem">Abordagem <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17L17 7M17 7H9M17 7V15"/></svg></a>
+              <a href="#consultorio">Localização <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17L17 7M17 7H9M17 7V15"/></svg></a>
+            </div>
+          </div>
+          <div class="nav-card nav-card--sand">
+            <p class="nav-card-label">Contato</p>
+            <div class="nav-card-links">
+              <a href="#contato">WhatsApp <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17L17 7M17 7H9M17 7V15"/></svg></a>
+              <a href="#consultorio">Marataízes, ES <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17L17 7M17 7H9M17 7V15"/></svg></a>
+            </div>
+          </div>
+        </div>
+      </nav>
+    </div>
+  </div>
+</header>
+
+<main id="top">
+  <section class="hero" id="heroSection">
+    <div class="hero-media">
+      <img class="hero-photo" id="heroPhoto" src="data:image/webp;base64,__HEROPHOTO__" alt="Dr. Daniel Sturzeneker, cirurgião-dentista, de jaleco branco, em retrato de estúdio" />
+      <div class="hero-scrim"></div>
+      <div class="hero-wash"></div>
+      <div class="hero-fade-bottom"></div>
+    </div>
+    <div class="hero-content" id="heroContent">
+      <div class="container">
+        <div class="hero-copy-block" data-reveal>
+          <p class="eyebrow eyebrow--light">Cirurgião-Dentista — Marataízes, ES</p>
+          <h1>Precisão clínica.<br><em>Cuidado&nbsp;humano.</em></h1>
+          <p class="lede lede--light">Odontologia contemporânea conduzida com tecnologia atual, comunicação clara e o tempo que cada caso pede.</p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#contato">
+              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.148.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347M12.05 21.785h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.83 9.83 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884M20.52 3.449C18.24 1.245 15.24 0 12.045 0 5.463 0 .104 5.359.101 11.943c0 2.105.549 4.16 1.595 5.977L0 24l6.235-1.635a11.94 11.94 0 005.71 1.454h.005c6.582 0 11.94-5.359 11.943-11.943a11.86 11.86 0 00-3.373-8.427"/></svg>
+              Agendar pelo WhatsApp
+            </a>
+            <a class="btn btn-outline-light" href="#tratamentos">Ver tratamentos</a>
+          </div>
+          <div class="hero-meta">
+            <span class="hero-meta-item">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M12 21s-7-6.1-7-11.5A7 7 0 0112 2a7 7 0 017 7.5C19 14.9 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.4"/></svg>
+              Marataízes — ES
+            </span>
+            <span class="hero-meta-divider" aria-hidden="true"></span>
+            <span class="hero-meta-item">Dr. Daniel Sturzeneker · CRO/ES 12.341</span>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="hero-scrollcue" aria-hidden="true"><span></span></div>
+  </section>
+
+  <section class="section section--pale" id="tratamentos">
+    <div class="container">
+      <div class="section-head" data-reveal>
+        <p class="eyebrow eyebrow--center">Tratamentos</p>
+        <h2>Cuidado odontológico em cada fase do seu sorriso</h2>
+      </div>
+      <div class="grid-cards">
+
+        <article class="card" data-reveal>
+          <div class="card-icon">
+            <svg viewBox="0 0 24 24"><path d="M8.3 4c-2 0-3.5 1.7-3.5 4 0 2 .6 4.3 1.1 6.2.5 1.9.9 4.1 1.9 4.1.9 0 1-1.9 1.4-3.4.3-1.1.9-1.9 1.8-1.9s1.5.8 1.8 1.9c.4 1.5.5 3.4 1.4 3.4 1 0 1.4-2.2 1.9-4.1.5-1.9 1.1-4.2 1.1-6.2 0-2.3-1.5-4-3.5-4-.9 0-1.6.4-2.3.4S9.2 4 8.3 4z"/><path d="M18.6 3.2l.4 1 1 .4-1 .4-.4 1-.4-1-1-.4 1-.4z"/></svg>
+          </div>
+          <h3>Odontologia Estética</h3>
+          <p>Harmonização e clareamento para um sorriso natural, equilibrado com o restante do rosto.</p>
+        </article>
+
+        <article class="card" data-reveal data-reveal-delay="1">
+          <div class="card-icon">
+            <svg viewBox="0 0 24 24"><path d="M9 6.5h6a1.2 1.2 0 011.2 1.3l-.3 2.6H8.1l-.3-2.6A1.2 1.2 0 019 6.5z"/><path d="M12 10.4V21M9.6 13.2h4.8M9.9 16h4.2M10.3 18.7h3.4"/></svg>
+          </div>
+          <h3>Implantodontia</h3>
+          <p>Reposição dentária com planejamento digital e previsibilidade de resultado.</p>
+        </article>
+
+        <article class="card" data-reveal data-reveal-delay="2">
+          <div class="card-icon">
+            <svg viewBox="0 0 24 24"><circle cx="5.5" cy="14" r="1.7"/><circle cx="12" cy="9" r="1.7"/><circle cx="18.5" cy="14" r="1.7"/><path d="M5.5 14C7 8.5 10 7 12 9c2 2 5 5 6.5-1"/></svg>
+          </div>
+          <h3>Ortodontia</h3>
+          <p>Alinhamento funcional e estético, com acompanhamento próximo em cada etapa.</p>
+        </article>
+
+        <article class="card" data-reveal>
+          <div class="card-icon">
+            <svg viewBox="0 0 24 24"><path d="M12 3l7 3.2v5.4c0 5-3 8.6-7 9.9-4-1.3-7-4.9-7-9.9V6.2z"/><path d="M8.7 12l2.3 2.3 4.3-4.6"/></svg>
+          </div>
+          <h3>Prevenção &amp; Periodontia</h3>
+          <p>Saúde gengival e manutenção preventiva contínua, evitando problemas maiores.</p>
+        </article>
+
+        <article class="card" data-reveal data-reveal-delay="1">
+          <div class="card-icon">
+            <svg viewBox="0 0 24 24"><path d="M19 8a7 7 0 10.9 6"/><path d="M19 4v4h-4"/></svg>
+          </div>
+          <h3>Reabilitação Oral</h3>
+          <p>Recuperação completa da função e da estética mastigatória, com planejamento amplo.</p>
+        </article>
+
+        <article class="card" data-reveal data-reveal-delay="2">
+          <div class="card-icon">
+            <svg viewBox="0 0 24 24"><rect x="6" y="4.5" width="12" height="16" rx="2"/><path d="M9.5 3.5h5a.7.7 0 01.7.7v1.1a.7.7 0 01-.7.7h-5a.7.7 0 01-.7-.7V4.2a.7.7 0 01.7-.7z"/><path d="M9 13l2 2 4-4.3"/></svg>
+          </div>
+          <h3>Clínica Geral</h3>
+          <p>Diagnóstico, restaurações e o cuidado do dia a dia da sua saúde bucal.</p>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="abordagem">
+    <div class="container">
+      <div class="quote-grid">
+        <figure class="pull-quote" data-reveal>
+          <blockquote>“Cada tratamento começa com uma escuta atenta — o sorriso certo é sempre o que faz sentido pra quem o usa.”</blockquote>
+          <figcaption>Dr. Daniel Sturzeneker</figcaption>
+        </figure>
+        <ul class="principles" data-reveal data-reveal-delay="1">
+          <li>
+            <span class="principle-num">01</span>
+            <div><h4>Diagnóstico primeiro</h4><p>Toda decisão parte de um exame completo, sem pressa e sem atalhos.</p></div>
+          </li>
+          <li>
+            <span class="principle-num">02</span>
+            <div><h4>Tecnologia a serviço da precisão</h4><p>Recursos digitais usados para reduzir incerteza — não para impressionar.</p></div>
+          </li>
+          <li>
+            <span class="principle-num">03</span>
+            <div><h4>Comunicação clara</h4><p>Você entende cada etapa do tratamento antes de decidir seguir com ela.</p></div>
+          </li>
+          <li>
+            <span class="principle-num">04</span>
+            <div><h4>Ambiente tranquilo</h4><p>Um consultório pensado para reduzir a ansiedade de quem está na cadeira.</p></div>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section--pale" id="consultorio">
+    <div class="container">
+      <div class="loc-grid">
+        <div class="loc-copy" data-reveal>
+          <p class="eyebrow">Onde estamos</p>
+          <h2>Atendimento em Marataízes — ES</h2>
+          <p class="lede">Consultas presenciais com horário previamente combinado, para que a sua espera seja a menor possível. No Google Maps, o consultório está identificado como <strong>Clínica Mara Sturzeneker</strong>.</p>
+          <div class="loc-actions">
+            <a class="btn btn-primary" href="https://share.google/xa7qqnzOMnPbJLoeY" target="_blank" rel="noopener noreferrer" aria-label="Abrir a localização do consultório no Google Maps — abre em nova aba">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M12 21s-7-6.1-7-11.5A7 7 0 0112 2a7 7 0 017 7.5C19 14.9 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.4"/></svg>
+              Abrir no Google Maps
+            </a>
+            <a class="btn btn-secondary" href="https://www.google.com/maps/dir/?api=1&amp;destination=Cl%C3%ADnica%20Mara%20Sturzeneker%2C%20Marata%C3%ADzes%2C%20ES" target="_blank" rel="noopener noreferrer" aria-label="Traçar rota até o consultório pelo Google Maps — abre em nova aba">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s-7-6.1-7-11.5A7 7 0 0112 2a7 7 0 017 7.5C19 14.9 12 21 12 21z"/><path d="M9.6 9.7l4.8-2.1-2.1 4.8-4.8 2.1z"/></svg>
+              Como chegar
+            </a>
+          </div>
+          <a class="loc-whats-link" href="#contato">
+            Prefere confirmar pelo WhatsApp?
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17L17 7M17 7H9M17 7V15"/></svg>
+          </a>
+        </div>
+        <a class="loc-visual" href="https://share.google/xa7qqnzOMnPbJLoeY" target="_blank" rel="noopener noreferrer" data-reveal data-reveal-delay="1" aria-label="Abrir Clínica Mara Sturzeneker no Google Maps — abre em nova aba">
+          <svg viewBox="0 0 320 220" fill="none" aria-hidden="true">
+            <path d="M0 150 Q40 130 80 150 T160 150 T240 150 T320 150" stroke="#286A96" stroke-width="1.4" opacity="0.55"/>
+            <path d="M0 172 Q40 156 80 172 T160 172 T240 172 T320 172" stroke="#286A96" stroke-width="1.4" opacity="0.35"/>
+            <path d="M0 194 Q40 182 80 194 T160 194 T240 194 T320 194" stroke="#286A96" stroke-width="1.4" opacity="0.2"/>
+            <circle cx="160" cy="112" r="5" fill="#123B5D"/>
+            <path d="M160 92a20 20 0 0120 20c0 13-20 34-20 34s-20-21-20-34a20 20 0 0120-20z" stroke="#123B5D" stroke-width="1.6"/>
+          </svg>
+          <span class="loc-visual-info">
+            <span class="loc-visual-name">Clínica Mara Sturzeneker</span>
+            <span class="loc-visual-city">Marataízes · ES</span>
+          </span>
+          <span class="loc-visual-cta">
+            Ver no Google Maps
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17L17 7M17 7H9M17 7V15"/></svg>
+          </span>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <section class="cta-final" id="contato">
+    <div class="container">
+      <div class="cta-inner" data-reveal>
+        <p class="eyebrow eyebrow--light eyebrow--center">Vamos conversar?</p>
+        <h2>Precisa cuidar do seu sorriso?</h2>
+        <p class="lede lede--light">Entre em contato pelo WhatsApp e consulte os horários disponíveis para atendimento em Marataízes.</p>
+        <a class="btn btn-light" href="#" id="ctaWhats">
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.148.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347M12.05 21.785h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.83 9.83 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884M20.52 3.449C18.24 1.245 15.24 0 12.045 0 5.463 0 .104 5.359.101 11.943c0 2.105.549 4.16 1.595 5.977L0 24l6.235-1.635a11.94 11.94 0 005.71 1.454h.005c6.582 0 11.94-5.359 11.943-11.943a11.86 11.86 0 00-3.373-8.427"/></svg>
+          Agendar pelo WhatsApp
+        </a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="footer">
+  <div class="container footer-inner">
+    <a class="brand brand--footer" href="#top">
+      <span class="brand-mark">DS</span>
+      <span class="brand-word">Dr. Daniel Sturzeneker<em>Cirurgião-Dentista</em></span>
+    </a>
+    <nav class="footer-nav" aria-label="Navegação do rodapé">
+      <a href="#tratamentos">Tratamentos</a>
+      <a href="#abordagem">Abordagem</a>
+      <a href="#consultorio">Consultório</a>
+      <a href="#contato">Contato</a>
+    </nav>
+    <p class="footer-fine">Cirurgião-Dentista · CRO/ES 12.341 · Marataízes, ES<br>As informações deste site não substituem uma avaliação clínica presencial.</p>
+  </div>
+  <div class="container">
+    <p class="footer-copy">© <span id="year"></span> Dr. Daniel Sturzeneker. Todos os direitos reservados.</p>
+  </div>
+</footer>
+
+<a class="whatsapp-float" href="#" id="floatWhats" aria-label="Agendar pelo WhatsApp">
+  <svg viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.148.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347M12.05 21.785h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.83 9.83 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884M20.52 3.449C18.24 1.245 15.24 0 12.045 0 5.463 0 .104 5.359.101 11.943c0 2.105.549 4.16 1.595 5.977L0 24l6.235-1.635a11.94 11.94 0 005.71 1.454h.005c6.582 0 11.94-5.359 11.943-11.943a11.86 11.86 0 00-3.373-8.427"/></svg>
+</a>
+
+<script>
+  (function(){
+    var yearEl = document.getElementById('year');
+    if (yearEl) yearEl.textContent = new Date().getFullYear();
+
+    var navShell = document.getElementById('navShell');
+    var navToggle = document.getElementById('navToggle');
+    var navPanel = document.getElementById('navPanel');
+    navToggle.addEventListener('click', function(){
+      var open = navShell.classList.toggle('open');
+      navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+      navPanel.setAttribute('aria-hidden', open ? 'false' : 'true');
+    });
+    navPanel.querySelectorAll('a').forEach(function(a){
+      a.addEventListener('click', function(){
+        navShell.classList.remove('open');
+        navToggle.setAttribute('aria-expanded', 'false');
+        navPanel.setAttribute('aria-hidden', 'true');
+      });
+    });
+
+    var heroSection = document.getElementById('heroSection');
+    var prefersReduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    var root = document.documentElement;
+    var ticking = false;
+
+    function updateScrollState(){
+      ticking = false;
+      var y = window.scrollY || window.pageYOffset;
+      navShell.classList.toggle('scrolled', y > 30);
+      if (!prefersReduced && heroSection){
+        var heroH = heroSection.offsetHeight || window.innerHeight;
+        var p = Math.min(1, Math.max(0, y / (heroH * 0.85)));
+        root.style.setProperty('--scroll-p', p.toFixed(4));
+      }
+    }
+    function onScroll(){
+      if (!ticking){ requestAnimationFrame(updateScrollState); ticking = true; }
+    }
+    window.addEventListener('scroll', onScroll, { passive: true });
+    window.addEventListener('resize', updateScrollState);
+    updateScrollState();
+
+    var cards = document.querySelectorAll('.card');
+    cards.forEach(function(card){
+      card.addEventListener('pointermove', function(e){
+        var r = card.getBoundingClientRect();
+        card.style.setProperty('--mx', (e.clientX - r.left) + 'px');
+        card.style.setProperty('--my', (e.clientY - r.top) + 'px');
+      });
+    });
+
+    if ('IntersectionObserver' in window){
+      var io = new IntersectionObserver(function(entries){
+        entries.forEach(function(entry){
+          if (entry.isIntersecting){
+            entry.target.classList.add('is-visible');
+            io.unobserve(entry.target);
+          }
+        });
+      }, { threshold: 0.15, rootMargin: '0px 0px -60px 0px' });
+      document.querySelectorAll('[data-reveal]').forEach(function(el){ io.observe(el); });
+    } else {
+      document.querySelectorAll('[data-reveal]').forEach(function(el){ el.classList.add('is-visible'); });
+    }
+  })();
+</script>
